@@ -39,7 +39,7 @@ const STATIC_GITHUB_PAGES: StaticPageSeo[] = [
 
 export default defineConfig(() => {
   return {
-    base: '/',
+    base: '/Sadamo-website/',
     plugins: [
       react(),
       tailwindcss(),
